@@ -1,4 +1,4 @@
-برج إيفل	ar	Eiffel_Tower
+برج إيفل	ar	fr:Tour_Eiffel
 برج خليفة	ar	Burj_Khalifa
 الأهرامات	ar	Giza_pyramid_complex
 تاج محل	ar	Taj_Mahal
@@ -32,7 +32,7 @@
 طاووس	ar	Indian_peafowl
 المها العربي	ar	Arabian_oryx
 صقر	ar	Peregrine_falcon
-قنفذ	ar	Domesticated_hedgehog
+قنفذ	ar	Hedgehog
 بومة	ar	Barn_owl
 دلفين	ar	Common_bottlenose_dolphin
 قرش	ar	Great_white_shark
@@ -54,7 +54,7 @@
 كنافة	ar	Knafeh
 مندي	ar	Mandi_(food)
 قهوة عربية	ar	Arabic_coffee
-فشار	ar	Popcorn
+ذرة	ar	Popcorn
 همبرجر	ar	Hamburger
 بطيخ	ar	Watermelon
 رمان	ar	Pomegranate
@@ -64,11 +64,10 @@
 دونات	ar	Doughnut
 تمر	ar	Date_palm
 بسبوسة	ar	Basbousa
-مكرونة	ar	Spaghetti
+مكرونة	ar	Spaghetti_and_meatballs
 آيس كريم	ar	Ice_cream
 PlayStation	en	PlayStation_5
 iPhone	en	IPhone
-Nintendo Switch	en	Nintendo_Switch
 Apple Watch	en	Apple_Watch
 AirPods	en	AirPods
 Lamborghini	en	Lamborghini_Aventador
@@ -78,11 +77,7 @@ Mustang	en	Ford_Mustang
 Jeep	en	Jeep_Wrangler
 Vespa	en	Vespa
 Land Cruiser	en	Toyota_Land_Cruiser
-LEGO	en	Lego
 Segway	en	Segway_PT
-Xbox	en	Xbox_Series_X_and_Series_S
-Kindle	en	Amazon_Kindle
-GoPro	en	GoPro
 Tesla	en	Tesla_Model_S
 مكعب روبيك	ar	Rubik%27s_Cube
 شطرنج	ar	Chess
@@ -92,7 +87,6 @@ Tesla	en	Tesla_Model_S
 تلسكوب	ar	Telescope
 مجهر	ar	Microscope
 آلة كاتبة	ar	Typewriter
-جرامافون	ar	Phonograph
 شريط كاسيت	ar	Cassette_tape
 قرص مرن	ar	Floppy_disk
 منارة	ar	Lighthouse
@@ -125,8 +119,6 @@ Tesla	en	Tesla_Model_S
 فانوس	ar	Lantern
 مسبحة	ar	Prayer_beads
 دلة	ar	Dallah_(coffee_pot)
-خيمة	ar	Tent
-قلعة رملية	ar	Sandcastle
 اليابان	ar	Flag_of_Japan
 البرازيل	ar	Flag_of_Brazil
 كندا	ar	Flag_of_Canada

@@ -15,7 +15,8 @@ async function get(url) {
   return null;
 }
 for (const [i, [a, l, t]] of rows.entries()) {
-  const r = await get('https://en.wikipedia.org/api/rest_v1/page/summary/' + t);
+  const [lang, page] = t.includes(':') ? t.split(':') : ['en', t];
+  const r = await get(`https://${lang}.wikipedia.org/api/rest_v1/page/summary/${page}`);
   const j = r && await r.json();
   let src = j?.thumbnail?.source, w = j?.originalimage?.width || 0;
   if (!src) { missing.push(t); continue; }
