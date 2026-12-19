@@ -9,7 +9,7 @@ const list = [], missing = [];
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function get(url) {
   for (let i = 0; i < 3; i++) {
-    try { const r = await fetch(url, { headers: { 'User-Agent': UA } }); if (r.ok) return r; if (r.status === 404) return null; } catch (e) {}
+    try { const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20000) }); if (r.ok) return r; console.log(r.status, url); if (r.status === 404 || r.status === 400) return null; } catch (e) {}
     await sleep(1500 * (i + 1));
   }
   return null;
@@ -19,7 +19,7 @@ for (const [i, [a, l, t]] of rows.entries()) {
   const j = r && await r.json();
   let src = j?.thumbnail?.source, w = j?.originalimage?.width || 0;
   if (!src) { missing.push(t); continue; }
-  if (w > 800) src = src.replace(/\/\d+px-/, '/800px-');
+  if (w > 960) src = src.replace(/\/\d+px-/, '/960px-');
   else if (j.originalimage && !/\.svg$/i.test(j.originalimage.source)) src = j.originalimage.source;
   const img = await get(src) || await get(j.thumbnail.source);
   if (!img) { missing.push(t); continue; }
@@ -27,6 +27,7 @@ for (const [i, [a, l, t]] of rows.entries()) {
   const name = `q${i}.${ext}`;
   fs.writeFileSync(`${out}/${name}`, Buffer.from(await img.arrayBuffer()));
   list.push({ a, l, img: 'img/' + name });
+  console.log(i, t, 'ok');
   await sleep(150);
 }
 fs.writeFileSync('app/src/main/assets/questions.js', 'window.Q=' + JSON.stringify(list) + ';\n');
